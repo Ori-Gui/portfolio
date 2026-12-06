@@ -4,7 +4,7 @@ Java · Spring Boot 개발자 **양준하**의 포트폴리오입니다. SSAFY 1
 
 - 🌐 **배포 사이트** — https://ori-gui.github.io/portfolio/
 - 🪪 **이력서(프로필 · 자격증)** — [00_profile_summary_assets/html/profile_summary.html](00_profile_summary_assets/html/profile_summary.html) (2페이지)
-- 📄 **통합 PDF** — [full_portfolio.pdf](pdf/full_portfolio.pdf) (18페이지) / [all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) (백엔드 4건 13페이지 · 12.6MB)
+- 📄 **통합 PDF** — [full_portfolio.pdf](pdf/full_portfolio.pdf) (18페이지) / [main_portfolio.pdf](pdf/main_portfolio.pdf) (이력서·백엔드 4건 15페이지 · 13.2MB, 사이드 제외) / [all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) (백엔드 4건 13페이지 · 12.6MB)
 - 🐙 **GitHub** — https://github.com/Ori-Gui
 - ✍️ **Velog** — https://velog.io/@ori_gui/posts
 
@@ -37,7 +37,7 @@ Java · Spring Boot 개발자 **양준하**의 포트폴리오입니다. SSAFY 1
 
 ## 🚀 프로젝트
 
-전체 18페이지 구성입니다 — **이력서(프로필·자격증) 2p → 백엔드 메인 4건 13p → 서브/AI 3p**. 지원 직무에 따라 13페이지(백엔드 전용)와 18페이지(이력서·서브 포함) 중 골라 제출할 수 있습니다.
+전체 18페이지 구성입니다 — **이력서(프로필·자격증) 2p → 백엔드 메인 4건 13p → 서브/AI 3p**. 지원 직무에 따라 13페이지(백엔드 전용), 15페이지(이력서 + 백엔드 4건, 사이드 제외), 18페이지(이력서·서브 포함) 중 골라 제출할 수 있습니다.
 
 | # | 프로젝트 | 기간 | 팀 · 역할 | 핵심 주제 |
 |---|---|---|---|---|
@@ -149,6 +149,7 @@ Spring Boot + Thymeleaf 기반 도서 커머스. NHN 아카데미 7기 8인 팀�
 | 파일 | 내용 |
 |---|---|
 | [pdf/full_portfolio.pdf](pdf/full_portfolio.pdf) | **전체 18페이지** — 이력서 2 + 백엔드 4건 13 + 서브 3 |
+| [pdf/main_portfolio.pdf](pdf/main_portfolio.pdf) | 이력서·백엔드 4건 **15페이지** — 이력서 2 + 백엔드 4건 13, 사이드 제외 (13.2MB) |
 | [pdf/all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) | 백엔드 4개 프로젝트 13페이지 통합본 (12.6MB) |
 | [pdf/profile_summary.pdf](pdf/profile_summary.pdf) | 이력서 2페이지 — 소개·주요 기술·학력·교육 / 수상·자격증·링크 |
 | [pdf/sub_projects_portfolio.pdf](pdf/sub_projects_portfolio.pdf) | 서브/AI 3페이지 — Travel Quest, YOLO Detect, FastAPI 실습 |
@@ -202,6 +203,7 @@ portfolio/
 ├── index.html                          # 포트폴리오 메인 (GitHub Pages 진입점)
 ├── pdf/
 │   ├── full_portfolio.pdf              # 전체 18페이지 (이력서 2 + 백엔드 13 + 서브 3)
+│   ├── main_portfolio.pdf              # 이력서 + 백엔드 4건 15페이지 (사이드 제외)
 │   ├── all_projects_portfolio.pdf      # 백엔드 4개 프로젝트 13페이지 통합본
 │   ├── profile_summary.pdf             # 이력서 2페이지
 │   ├── sub_projects_portfolio.pdf      # 서브/AI 3페이지
