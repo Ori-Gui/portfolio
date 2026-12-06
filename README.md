@@ -3,8 +3,9 @@
 Java · Spring Boot 개발자 **양준하**의 포트폴리오입니다. SSAFY 13기와 NHN 아카데미 7기에서 진행한 프로젝트 4건을 "문제 → 해결 → 결과" 순서로 페이지마다 정리했고, 같은 내용을 PDF로도 내려받을 수 있습니다. 이 저장소는 [GitHub Pages](https://ori-gui.github.io/portfolio/)로 배포되는 사이트 소스이며, 빌드 과정 없이 정적 HTML만으로 동작합니다.
 
 - 🌐 **배포 사이트** — https://ori-gui.github.io/portfolio/
-- 🪪 **이력서(프로필 · 자격증)** — [00_profile_summary_assets/html/profile_summary.html](00_profile_summary_assets/html/profile_summary.html) (2페이지)
+- 🪪 **이력서(프로필 · 자격증)** — [00_profile_summary_assets/html/profile_summary.html](00_profile_summary_assets/html/profile_summary.html) (2페이지) · [주요 기술 제외 버전](00_profile_summary_assets/html/profile_summary_no_skills.html)
 - 📄 **통합 PDF** — [full_portfolio.pdf](pdf/full_portfolio.pdf) (18페이지) / [main_portfolio.pdf](pdf/main_portfolio.pdf) (이력서·백엔드 4건 15페이지 · 13.2MB, 사이드 제외) / [all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) (백엔드 4건 13페이지 · 12.6MB)
+- 🧾 **주요 기술 제외 PDF** — [main_portfolio_no_skills.pdf](pdf/main_portfolio_no_skills.pdf) (이력서·백엔드 4건 15페이지 · 13.0MB) / [full_portfolio_no_skills.pdf](pdf/full_portfolio_no_skills.pdf) (전체 18페이지 · 15.6MB) — 이력서의 ‘주요 기술’ 표를 뺀 버전
 - 🐙 **GitHub** — https://github.com/Ori-Gui
 - ✍️ **Velog** — https://velog.io/@ori_gui/posts
 
@@ -151,7 +152,10 @@ Spring Boot + Thymeleaf 기반 도서 커머스. NHN 아카데미 7기 8인 팀�
 | [pdf/full_portfolio.pdf](pdf/full_portfolio.pdf) | **전체 18페이지** — 이력서 2 + 백엔드 4건 13 + 서브 3 |
 | [pdf/main_portfolio.pdf](pdf/main_portfolio.pdf) | 이력서·백엔드 4건 **15페이지** — 이력서 2 + 백엔드 4건 13, 사이드 제외 (13.2MB) |
 | [pdf/all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) | 백엔드 4개 프로젝트 13페이지 통합본 (12.6MB) |
+| [pdf/full_portfolio_no_skills.pdf](pdf/full_portfolio_no_skills.pdf) | **전체 18페이지** — 이력서 2(‘주요 기술’ 제외) + 백엔드 4건 13 + 서브 3 (15.6MB) |
+| [pdf/main_portfolio_no_skills.pdf](pdf/main_portfolio_no_skills.pdf) | 이력서(‘주요 기술’ 제외)·백엔드 4건 **15페이지** — 사이드 제외 (13.0MB) |
 | [pdf/profile_summary.pdf](pdf/profile_summary.pdf) | 이력서 2페이지 — 소개·주요 기술·학력·교육 / 수상·자격증·링크 |
+| [pdf/profile_summary_no_skills.pdf](pdf/profile_summary_no_skills.pdf) | 이력서 2페이지 — ‘주요 기술’ 표 제외 (406KB) |
 | [pdf/sub_projects_portfolio.pdf](pdf/sub_projects_portfolio.pdf) | 서브/AI 3페이지 — Travel Quest, YOLO Detect, FastAPI 실습 |
 | [pdf/agzak_portfolio.pdf](pdf/agzak_portfolio.pdf) | 아그작 — 개요·아키텍처·랭킹 이원화·운영 성과 4페이지 |
 | [pdf/toktokggubi_portfolio.pdf](pdf/toktokggubi_portfolio.pdf) | 똑똑꺼비 — 개요·OCR 파이프라인·OAuth2 딥링크 3페이지 |
@@ -204,15 +208,18 @@ portfolio/
 ├── pdf/
 │   ├── full_portfolio.pdf              # 전체 18페이지 (이력서 2 + 백엔드 13 + 서브 3)
 │   ├── main_portfolio.pdf              # 이력서 + 백엔드 4건 15페이지 (사이드 제외)
+│   ├── full_portfolio_no_skills.pdf    # 전체 18페이지 (이력서 '주요 기술' 제외)
+│   ├── main_portfolio_no_skills.pdf    # 이력서(주요 기술 제외) + 백엔드 4건 15페이지
 │   ├── all_projects_portfolio.pdf      # 백엔드 4개 프로젝트 13페이지 통합본
 │   ├── profile_summary.pdf             # 이력서 2페이지
+│   ├── profile_summary_no_skills.pdf   # 이력서 2페이지 ('주요 기술' 제외)
 │   ├── sub_projects_portfolio.pdf      # 서브/AI 3페이지
 │   ├── agzak_portfolio.pdf
 │   ├── ttomanito_portfolio.pdf
 │   ├── toktokggubi_portfolio.pdf
 │   └── bookstore_portfolio.pdf
 ├── 00_profile_summary_assets/
-│   ├── html/                           # 이력서 (2페이지)
+│   ├── html/                           # 이력서 (2페이지) · 주요 기술 제외 버전 포함
 │   └── img/profile_photo.jpg            # 증명사진
 ├── 01_bookstore_portfolio_assets/
 │   ├── html/                           # 개요 · 검색 엔진 · 한글 분석기 (3페이지)

@@ -308,6 +308,20 @@
     margin-top: 12px;
     margin-bottom: 0;
   }
+  .full-pdf .download-row {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .full-pdf .download-row-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.55);
+    margin-right: 4px;
+    letter-spacing: 0.02em;
+  }
 
   footer {
     text-align: center;
@@ -490,7 +504,12 @@
     <a class="download" href="pdf/full_portfolio.pdf" target="_blank">전체 18p 다운로드 (이력서·서브 포함)</a>
     <a class="download ghost" href="pdf/main_portfolio.pdf" target="_blank">이력서·백엔드 4건 15p</a>
     <a class="download ghost" href="pdf/all_projects_portfolio.pdf" target="_blank">백엔드 4건 13p</a>
-    <p class="download-note">지원 직무에 따라 13p(백엔드 전용) · 15p(이력서 포함, 사이드 제외) · 18p(이력서·서브 포함) 중에서 선택해 제출하세요.</p>
+    <div class="download-row">
+      <span class="download-row-label">이력서 ‘주요 기술’ 제외</span>
+      <a class="download ghost" href="pdf/main_portfolio_no_skills.pdf" target="_blank">이력서·백엔드 4건 15p</a>
+      <a class="download ghost" href="pdf/full_portfolio_no_skills.pdf" target="_blank">전체 18p</a>
+    </div>
+    <p class="download-note">지원 직무에 따라 13p(백엔드 전용) · 15p(이력서 포함, 사이드 제외) · 18p(이력서·서브 포함) 중에서 선택해 제출하세요. 이력서의 ‘주요 기술’ 표를 빼야 하면 ‘주요 기술’ 제외 15p · 18p 버전을 쓰면 됩니다.</p>
   </div>
 
   <footer>

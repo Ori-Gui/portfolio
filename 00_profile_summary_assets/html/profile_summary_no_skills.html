@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>양준하 — 이력서 (Profile &amp; Credentials)</title>
+<link rel="icon" href="data:,">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Serif+KR:wght@400;500;600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #212121;
+    --sub: #3F3F46;
+    --line: #E4E4E7;
+    --mark: #CFD0D4;
+    --accent: #2563EB;
+  }
+
+  html, body {
+    font-family: 'Noto Sans KR', 'Pretendard', -apple-system, 'Malgun Gothic', sans-serif;
+    background: #DDE0E5;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @page { size: 1190px 1684px; margin: 0; }
+
+  .page {
+    position: relative;
+    width: 1190px;
+    height: 1684px;
+    margin: 0 auto 24px;
+    padding: 40px 40px 0;
+    background: #FFFFFF;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+  }
+  .page:last-of-type { margin-bottom: 0; page-break-after: auto; break-after: auto; }
+
+  /* ───────── 머리글 (1p) ───────── */
+  .page-1 { padding-top: 34px; }
+  .masthead { position: relative; height: 331px; }
+  .wordmark {
+    font-family: 'Noto Serif KR', 'Noto Serif CJK KR', 'Noto Serif', Georgia, serif;
+    font-size: 72px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--mark);
+    padding-top: 9px;
+  }
+  .headline {
+    margin-top: 14px;
+    font-size: 48px;
+    line-height: 57px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .contact { margin-top: 18px; font-size: 18px; line-height: 35px; font-weight: 600;  }
+  .portrait {
+    position: absolute;
+    top: 121px;
+    right: 19px;
+    width: 148px;
+    height: 190px;
+  }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .rule-strong { height: 4px; background: var(--ink); }
+  .rule { height: 2px; background: var(--line); }
+
+  /* ───────── 소개 문단 ─────────
+     주요 기술 섹션을 제외한 만큼 위아래 여백을 넓혀 1페이지 전체 높이(1559px)를 채운다 */
+  .lead { height: 390px; padding-top: 88px; }
+  .lead-title { font-size: 24px; line-height: 36px; font-weight: 700; }
+  .lead-body { margin-top: 22px; font-size: 18px; line-height: 34px;  color: var(--ink); }
+
+  /* ───────── 공통 2단 섹션 ───────── */
+  .sec { border-top: 2px solid var(--line); display: grid; grid-template-columns: 517px 1fr; }
+  .sec > .label {
+    font-size: 24px;
+    font-weight: 700;
+    padding-top: 58px;
+    color: var(--ink);
+  }
+  .sec > .body { padding-right: 22px; }
+
+  /* ───────── 학력 · 교육 ───────── */
+  .sec-school { height: 285px; }
+  .sec-training { height: 515px; }
+  .sec-school .body { padding-top: 82px; }
+  .sec-training .body { padding-top: 82px; }
+  .sec-school .label,
+  .sec-training .label { padding-top: 76px; }
+
+  .entry { position: relative; }
+  .entry .row-1 { display: flex; justify-content: space-between; align-items: baseline; }
+  .entry .name { font-size: 18px; font-weight: 700;  }
+  .entry .date { font-size: 16px; color: var(--sub);  }
+  .entry .detail { margin-top: 3px; font-size: 16px; color: var(--sub);  }
+
+  .sec-school .entry { height: 60px; }
+  .sec-training .entry { height: 118px; }
+
+  /* ───────── 2p: 수상 · 자격증 · 링크 ───────── */
+  .page-2 { padding-top: 91px; }
+  /* 수상·자격증: 줄간격(entry height)과 구분선 여백(padding-top / section height)을 두 섹션 동일하게 */
+  .sec-awards { height: 596px; }
+  .sec-awards .label { padding-top: 50px; }
+  .sec-certs { height: 683px; }
+  .sec-certs .label { padding-top: 50px; }
+  .sec-links { height: 242px; border-bottom: 2px solid var(--line); }
+  .sec-links .label { padding-top: 50px; }
+
+  .award-list { padding-top: 52px; }
+  .award-list .entry { height: 87px; }
+  .cert-list { padding-top: 52px; }
+  .cert-list .entry { height: 87px; }
+  .cert-list .date { color: var(--sub); }
+
+  .link-list { padding-top: 52px; }
+  .link-list .link { display: block; text-decoration: none; color: var(--ink); margin-bottom: 26px; }
+  .link-list .url { font-size: 18px; font-weight: 500; }
+  .link-list .kind { margin-top: 4px; font-size: 16px; color: var(--sub); }
+
+  /* ───────── 페이지 이동 (화면용) ───────── */
+  @media print { .page-nav { display: none !important; } }
+  .page-nav {
+    position: fixed;
+    bottom: 16px; left: 50%;
+    transform: translateX(-50%);
+    background: rgba(33, 33, 33, 0.95);
+    color: #FFFFFF;
+    padding: 10px 14px;
+    border-radius: 99px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    font-size: 13px;
+    z-index: 1000;
+  }
+  .page-nav .pn-btn { color: #FFFFFF; text-decoration: none; padding: 7px 14px; border-radius: 99px; font-weight: 600; white-space: nowrap; }
+  .page-nav .pn-btn:hover { background: rgba(255,255,255,0.12); }
+  .page-nav .pn-home { color: #FFFFFF; text-decoration: none; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255,255,255,0.1); font-size: 16px; }
+  .page-nav .pn-home:hover { background: rgba(255,255,255,0.22); }
+  .page-nav .pn-indicator { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: rgba(255,255,255,0.7); padding: 0 8px; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ 1 / 2 ═══════════════ -->
+<section class="page page-1">
+
+  <header class="masthead">
+    <div class="wordmark">Intro</div>
+    <h1 class="headline">경험과 열정으로 끊임없이<br>성장하는 개발자, 양준하 입니다.</h1>
+    <div class="contact">
+      <div>2000.04.28</div>
+      <div>dign552@naver.com / 010-6306-9465</div>
+    </div>
+    <figure class="portrait"><img src="../img/profile_photo.jpg" alt="양준하 증명사진"></figure>
+  </header>
+
+  <div class="rule-strong"></div>
+
+  <div class="lead">
+    <p class="lead-title">좋은 서비스를 만들기 위해 깊이 고민하고 책임감 있게 구현하는 개발자입니다.</p>
+    <p class="lead-body">
+      서비스를 단순히 “만드는 대상”이 아니라 지속적으로 개선하고 책임져야 하는 결과물로 바라봅니다.<br>
+      Spring Boot 기반 백엔드 개발, 데이터베이스 설계, 서버 구조 설계에 관심을 가지고 다양한 프로젝트를 수행해왔으며,<br>
+      실제 구현 과정에서 성능, 유지보수성, 확장성을 함께 고려하는 개발자로 성장하고 있습니다.
+    </p>
+  </div>
+
+  <section class="sec sec-school">
+    <div class="label">학력</div>
+    <div class="body">
+      <div class="entry">
+        <div class="row-1">
+          <span class="name">충남대학교 공과대학</span>
+          <span class="date">2019.03 - 2025.02</span>
+        </div>
+        <div class="detail">컴퓨터융합학부</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-training">
+    <div class="label">교육</div>
+    <div class="body">
+      <div class="entry">
+        <div class="row-1">
+          <span class="name">삼성 청년 SW·AI 아카데미 (SSAFY)</span>
+          <span class="date">2025. 01 - 2025.12</span>
+        </div>
+        <div class="detail">13기 Java 전공자반</div>
+      </div>
+      <div class="entry">
+        <div class="row-1">
+          <span class="name">NHN 아카데미</span>
+          <span class="date">2024. 07 - 2024.12</span>
+        </div>
+        <div class="detail">Java / Spring 백엔드 과정</div>
+      </div>
+      <div class="entry">
+        <div class="row-1">
+          <span class="name">CNU SW 아카데미</span>
+          <span class="date">2023. 07 - 2023.12</span>
+        </div>
+        <div class="detail">3기 Frontend 과정</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rule" style="position:absolute;left:40px;right:40px;bottom:123px;"></div>
+
+</section>
+
+<!-- ═══════════════ 2 / 2 ═══════════════ -->
+<section class="page page-2">
+
+  <section class="sec sec-awards">
+    <div class="label">수상</div>
+    <div class="body">
+      <div class="award-list">
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">KSC2024 학부생/주니어 논문 경진대회 - 장려상</span>
+            <span class="date">2025.02</span>
+          </div>
+          <div class="detail">한국정보과학회</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">삼성 청년 SW·AI 아카데미 특화 PJT - 우수상 (1등)</span>
+            <span class="date">2025.09</span>
+          </div>
+          <div class="detail">삼성전자</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">삼성 청년 SW·AI 아카데미 자율 PJT - 우수상 (2등)</span>
+            <span class="date">2025.11</span>
+          </div>
+          <div class="detail">삼성전자</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">삼성 청년 SW·AI 아카데미 성적 우수상</span>
+            <span class="date">2025.12</span>
+          </div>
+          <div class="detail">고용노동부</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">CNU 창의SW/AI 축전 DevDay 코딩경진대회 - 장려상</span>
+            <span class="date">2024.11</span>
+          </div>
+          <div class="detail">충남대학교 컴퓨터융합학부</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">CNU SW 아카데미 프로젝트 경진대회 - 우수상</span>
+            <span class="date">2023.11</span>
+          </div>
+          <div class="detail">충남대학교 정보화본부</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-certs">
+    <div class="label">자격증</div>
+    <div class="body">
+      <div class="cert-list">
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">SQLD</span>
+            <span class="date">2023.07</span>
+          </div>
+          <div class="detail">한국데이터산업진흥원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">TOPCIT - 3수준</span>
+            <span class="date">2024.10</span>
+          </div>
+          <div class="detail">정보통신기획평가원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">정보처리기사</span>
+            <span class="date">2025.06</span>
+          </div>
+          <div class="detail">한국산업인력공단</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">TOEIC Speaking - IM3</span>
+            <span class="date">2025.09</span>
+          </div>
+          <div class="detail">YBM 한국TOEIC위원회</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">ADsP</span>
+            <span class="date">2026.06</span>
+          </div>
+          <div class="detail">한국데이터산업진흥원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">리눅스마스터 2급</span>
+            <span class="date">2026.07</span>
+          </div>
+          <div class="detail">한국정보통신진흥협회</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">한국사능력검정시험 2급</span>
+            <span class="date">2026.10</span>
+          </div>
+          <div class="detail">국사편찬위원회</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-links">
+    <div class="label">링크</div>
+    <div class="body">
+      <div class="link-list">
+        <a class="link" href="https://velog.io/@ori_gui/posts">
+          <div class="url">https://velog.io/@ori_gui/posts</div>
+          <div class="kind">블로그</div>
+        </a>
+        <a class="link" href="https://github.com/Ori-Gui">
+          <div class="url">https://github.com/Ori-Gui</div>
+          <div class="kind">github</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<nav class="page-nav">
+  <span class="pn-btn" style="color:rgba(255,255,255,0.3);cursor:not-allowed;">← 이전</span>
+  <a href="../../index.html" class="pn-home" title="홈으로">⌂</a>
+  <span class="pn-indicator">Profile · 1–2 / 18</span>
+  <a href="../../04_agzak_portfolio_assets/html/agzak_page1_overview.html" class="pn-btn pn-next" title="다음: 아그작">아그작 →</a>
+</nav>
+
+</body>
+</html>
