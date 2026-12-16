@@ -104,21 +104,27 @@
   .sec-school .entry { height: 60px; }
   .sec-training .entry { height: 118px; }
 
-  /* ───────── 2p: 수상 · 자격증 · 링크 ───────── */
+  /* ───────── 2p: 어학 · 자격증 · 수상 · 링크 ───────── */
   .page-2 { padding-top: 91px; }
-  /* 수상·자격증: 줄간격(entry height)과 구분선 여백(padding-top / section height)을 두 섹션 동일하게
-     자격증 8건(빅데이터분석기사 추가)이 2페이지에 들어가도록 항목 높이를 87 → 83px로 함께 조정 */
-  .sec-awards { height: 572px; }
-  .sec-awards .label { padding-top: 50px; }
-  .sec-certs { height: 738px; }
+  /* 어학을 자격증에서 분리해 4개 섹션이 되었다. 라벨 위치(padding-top 50px)와 구분선 여백
+     (list padding-top 52px)은 그대로 두고, 항목 높이만 83 → 79px, 섹션 하단 여유를 22 → 16px로
+     조정해 2페이지(높이 1684px)를 넘지 않게 맞췄다. 네 섹션 모두 같은 값으로 통일했다. */
+  .sec-lang { height: 147px; }
+  .sec-lang .label { padding-top: 50px; }
+  .sec-certs { height: 621px; }
   .sec-certs .label { padding-top: 50px; }
+  .sec-awards { height: 542px; }
+  .sec-awards .label { padding-top: 50px; }
   .sec-links { height: 242px; border-bottom: 2px solid var(--line); }
   .sec-links .label { padding-top: 50px; }
 
-  .award-list { padding-top: 52px; }
-  .award-list .entry { height: 83px; }
+  .lang-list { padding-top: 52px; }
+  .lang-list .entry { height: 79px; }
   .cert-list { padding-top: 52px; }
-  .cert-list .entry { height: 83px; }
+  .cert-list .entry { height: 79px; }
+  .award-list { padding-top: 52px; }
+  .award-list .entry { height: 79px; }
+  .lang-list .date,
   .cert-list .date { color: var(--sub); }
 
   .link-list { padding-top: 52px; }
@@ -223,6 +229,78 @@
 <!-- ═══════════════ 2 / 2 ═══════════════ -->
 <section class="page page-2">
 
+  <section class="sec sec-lang">
+    <div class="label">어학</div>
+    <div class="body">
+      <div class="lang-list">
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">TOEIC Speaking - IM3</span>
+            <span class="date">2025.09</span>
+          </div>
+          <div class="detail">YBM 한국TOEIC위원회</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-certs">
+    <div class="label">자격증</div>
+    <div class="body">
+      <div class="cert-list">
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">SQLD</span>
+            <span class="date">2023.07</span>
+          </div>
+          <div class="detail">한국데이터산업진흥원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">TOPCIT - 3수준</span>
+            <span class="date">2024.10</span>
+          </div>
+          <div class="detail">정보통신기획평가원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">정보처리기사</span>
+            <span class="date">2025.06</span>
+          </div>
+          <div class="detail">한국산업인력공단</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">ADsP</span>
+            <span class="date">2026.06</span>
+          </div>
+          <div class="detail">한국데이터산업진흥원</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">리눅스마스터 2급</span>
+            <span class="date">2026.07</span>
+          </div>
+          <div class="detail">한국정보통신진흥협회</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">한국사능력검정시험 2급</span>
+            <span class="date">2026.10</span>
+          </div>
+          <div class="detail">국사편찬위원회</div>
+        </div>
+        <div class="entry">
+          <div class="row-1">
+            <span class="name">빅데이터분석기사</span>
+            <span class="date">2026.12</span>
+          </div>
+          <div class="detail">한국데이터산업진흥원</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec sec-awards">
     <div class="label">수상</div>
     <div class="body">
@@ -268,70 +346,6 @@
             <span class="date">2023.11</span>
           </div>
           <div class="detail">충남대학교 정보화본부</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec sec-certs">
-    <div class="label">자격증</div>
-    <div class="body">
-      <div class="cert-list">
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">SQLD</span>
-            <span class="date">2023.07</span>
-          </div>
-          <div class="detail">한국데이터산업진흥원</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">TOPCIT - 3수준</span>
-            <span class="date">2024.10</span>
-          </div>
-          <div class="detail">정보통신기획평가원</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">정보처리기사</span>
-            <span class="date">2025.06</span>
-          </div>
-          <div class="detail">한국산업인력공단</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">TOEIC Speaking - IM3</span>
-            <span class="date">2025.09</span>
-          </div>
-          <div class="detail">YBM 한국TOEIC위원회</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">ADsP</span>
-            <span class="date">2026.06</span>
-          </div>
-          <div class="detail">한국데이터산업진흥원</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">리눅스마스터 2급</span>
-            <span class="date">2026.07</span>
-          </div>
-          <div class="detail">한국정보통신진흥협회</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">한국사능력검정시험 2급</span>
-            <span class="date">2026.10</span>
-          </div>
-          <div class="detail">국사편찬위원회</div>
-        </div>
-        <div class="entry">
-          <div class="row-1">
-            <span class="name">빅데이터분석기사</span>
-            <span class="date">2026.12</span>
-          </div>
-          <div class="detail">한국데이터산업진흥원</div>
         </div>
       </div>
     </div>

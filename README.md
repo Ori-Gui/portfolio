@@ -154,8 +154,8 @@ Spring Boot + Thymeleaf 기반 도서 커머스. NHN 아카데미 7기 8인 팀�
 | [pdf/all_projects_portfolio.pdf](pdf/all_projects_portfolio.pdf) | 백엔드 4개 프로젝트 13페이지 통합본 (12.6MB) |
 | [pdf/full_portfolio_no_skills.pdf](pdf/full_portfolio_no_skills.pdf) | **전체 18페이지** — 이력서 2(‘주요 기술’ 제외) + 백엔드 4건 13 + 서브 3 (15.6MB) |
 | [pdf/main_portfolio_no_skills.pdf](pdf/main_portfolio_no_skills.pdf) | 이력서(‘주요 기술’ 제외)·백엔드 4건 **15페이지** — 사이드 제외 (13.0MB) |
-| [pdf/profile_summary.pdf](pdf/profile_summary.pdf) | 이력서 2페이지 — 소개·주요 기술·학력·교육 / 수상·자격증·링크 (595KB) |
-| [pdf/profile_summary_no_skills.pdf](pdf/profile_summary_no_skills.pdf) | 이력서 2페이지 — ‘주요 기술’ 표 제외 (408KB) |
+| [pdf/profile_summary.pdf](pdf/profile_summary.pdf) | 이력서 2페이지 — 소개·주요 기술·학력·교육 / 어학·자격증·수상·링크 (595KB) |
+| [pdf/profile_summary_no_skills.pdf](pdf/profile_summary_no_skills.pdf) | 이력서 2페이지 — ‘주요 기술’ 표 제외 (409KB) |
 | [pdf/sub_projects_portfolio.pdf](pdf/sub_projects_portfolio.pdf) | 서브/AI 3페이지 — Travel Quest, YOLO Detect, FastAPI 실습 |
 | [pdf/agzak_portfolio.pdf](pdf/agzak_portfolio.pdf) | 아그작 — 개요·아키텍처·랭킹 이원화·운영 성과 4페이지 |
 | [pdf/toktokggubi_portfolio.pdf](pdf/toktokggubi_portfolio.pdf) | 똑똑꺼비 — 개요·OCR 파이프라인·OAuth2 딥링크 3페이지 |
@@ -166,10 +166,11 @@ Spring Boot + Thymeleaf 기반 도서 커머스. NHN 아카데미 7기 8인 팀�
 
 ---
 
-## 🪪 자격증 · 어학
+## 🪪 어학 · 자격증
 
 | 구분 | 자격증 / 시험 | 발급 기관 | 취득일 |
 |---|---|---|---|
+| 어학 | TOEIC Speaking — IM3 | YBM한국TOEIC위원회 | 2025.10.11 |
 | 자격증 | 정보처리기사 | 한국산업인력공단 | 2025.06.13 |
 | 자격증 | SQLD | 한국데이터산업진흥원 | 2023.07.07 |
 | 자격증 | ADsP | 한국데이터산업진흥원 | 2026.06.05 |
@@ -177,7 +178,6 @@ Spring Boot + Thymeleaf 기반 도서 커머스. NHN 아카데미 7기 8인 팀�
 | 자격증 | TOPCIT — 3수준 | 정보통신기획평가원 | 2024.10.12 |
 | 자격증 | 한국사능력검정 2급 | 국사편찬위원회 | 2026.10.30 |
 | 자격증 | 빅데이터분석기사 | 한국데이터산업진흥원 | 2026.12.18 |
-| 어학 | TOEIC Speaking — IM3 | YBM한국TOEIC위원회 | 2025.10.11 |
 
 ## 🏆 수상
 
